@@ -17,8 +17,10 @@
   --pad: clamp(20px, 5vw, 48px);
   --radius: 4px;
 
-  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  /* Archivo is one variable family; the display face is the same font at
+     the expanded width (font-stretch: 125%). */
+  --font-display: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
@@ -46,22 +48,29 @@ a { color: inherit; }
 .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--pad); }
 
 /* ---------------------------- typography ---------------------------- */
-.display { font-family: var(--font-display); font-weight: 900; letter-spacing: -.01em; line-height: 1.02; }
+.display { font-family: var(--font-display); font-stretch: 125%; font-weight: 800; letter-spacing: -.02em; line-height: 1.0; }
 
 .h-hero {
-  font-size: clamp(2.6rem, 8.5vw, 5.5rem);
-  margin: .1em 0 .35em;
+  font-size: clamp(1.9rem, 7.4vw, 4.8rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -.025em;
+  line-height: .98;
+  margin: .12em 0 .4em;
   text-wrap: balance;
 }
 .h-sec {
-  font-size: clamp(2rem, 5.5vw, 3.4rem);
+  font-size: clamp(1.7rem, 4.6vw, 3rem);
+  letter-spacing: -.02em;
+  line-height: 1.02;
   margin: 0;
   text-wrap: balance;
 }
 
 .eyebrow {
-  font-size: .78rem;
-  letter-spacing: .22em;
+  font-family: var(--font-body);
+  font-size: .74rem;
+  letter-spacing: .26em;
   text-transform: uppercase;
   color: var(--accent);
   margin: 0;
@@ -209,7 +218,7 @@ a { color: inherit; }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(28px, 4vw, 44px); grid-template-columns: 1fr; counter-reset: step; }
 @media (min-width: 720px) { .steps { grid-template-columns: repeat(3, 1fr); } }
 .step { border-top: 1px solid var(--bg-line); padding-top: 1.4rem; }
-.step__n { font-family: var(--font-display); font-weight: 900; font-size: 2.4rem; color: var(--accent); display: block; line-height: 1; }
+.step__n { font-family: var(--font-display); font-stretch: 125%; font-weight: 900; font-size: 2.4rem; color: var(--accent); display: block; line-height: 1; }
 .step__t { font-size: 1.25rem; margin: .8rem 0 .4rem; font-weight: 600; }
 .step__d { color: var(--ink-dim); margin: 0; }
 
@@ -218,7 +227,7 @@ a { color: inherit; }
 @media (min-width: 720px) { .creds { grid-template-columns: minmax(0, 320px) 1fr; } }
 .creds__photo { position: relative; aspect-ratio: 1 / 1; border-radius: var(--radius); overflow: hidden; box-shadow: 0 0 0 1px var(--bg-line); max-width: 320px; }
 .creds__quote { margin: 0; }
-.creds__quote p { font-size: clamp(1.4rem, 3.6vw, 2rem); font-weight: 500; line-height: 1.15; margin: 0 0 1.2rem; }
+.creds__quote p { font-size: clamp(1.4rem, 3.6vw, 2rem); font-weight: 600; letter-spacing: -.015em; line-height: 1.12; margin: 0 0 1.2rem; }
 .creds__by { color: var(--ink-dim); font-size: .98rem; line-height: 1.5; }
 .creds__by strong { color: var(--ink); font-size: 1.05rem; }
 
