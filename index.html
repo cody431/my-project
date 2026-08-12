@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+  <!-- ============================ SEO ============================ -->
+  <title>HolyGrade — Cinematic PowerGrade for DaVinci Resolve</title>
+  <meta name="description" content="One PowerGrade. Drop it on your DaVinci Resolve timeline and get the cinematic look you've been chasing — in seconds, not years. $120, instant download." />
+  <link rel="canonical" href="https://holygrade.example.com/" />
+  <meta name="theme-color" content="#0C0C0E" />
+
+  <!-- Open Graph / social share (best after-frame) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Your footage isn't the problem. Your grade is." />
+  <meta property="og:description" content="A PowerGrade for DaVinci Resolve. Drop it on your timeline for an instant cinematic grade." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your footage isn't the problem. Your grade is." />
+  <meta name="twitter:description" content="A PowerGrade for DaVinci Resolve. Drop it on your timeline for an instant cinematic grade." />
+  <meta name="twitter:image" content="assets/og-image.png" />
+
+  <!-- ============================ Fonts ============================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,900&display=swap" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230C0C0E'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='%23E8A54B' stroke-width='2.5' fill='none'/%3E%3C/svg%3E" />
+
+  <!--
+    ============================ CONFIG ============================
+    One-stop settings. Change these, deploy, done.
+      • Launch banner: flip data-banner to "on" (or "off") on <html> below.
+      • Checkout URL:  find/replace  __CHECKOUT_URL__  across this file
+                       (it is set as a real href so buttons work even if Lemon.js fails).
+  -->
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ======================= LAUNCH BANNER (OFF by default) ======================= -->
+  <!-- Turn ON: change data-banner="off" to data-banner="on" on the <html> tag ... -->
+  <script>document.documentElement.setAttribute('data-banner', 'off');</script>
+  <div class="banner" role="region" aria-label="Announcement">
+    <div class="banner__inner wrap">
+      <p class="banner__text">Launch week — the first 50 editors get the Editor's Resource Bundle ($1,500 value) added at checkout.</p>
+      <button class="banner__close" type="button" aria-label="Dismiss announcement">&times;</button>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ================================ HERO ================================ -->
+    <header class="hero wrap">
+      <!-- Signature element: interactive before/after slider on real footage -->
+      <figure class="ba ba--hero" data-ba aria-label="Before and after grade comparison. Drag to reveal.">
+        <div class="ba__media" style="--pos:50%">
+          <!-- AFTER (underneath, full frame) -->
+          <div class="ba__pane ba__pane--after">
+            <div class="ba__ph ba__ph--after"><span class="ba__label">AFTER</span></div>
+            <img class="ba__img" src="assets/after-1.jpg" alt="Graded footage: rich cinematic contrast and warm skin tones." loading="eager" decoding="async" onerror="this.remove()" />
+          </div>
+          <!-- BEFORE (on top, clipped to handle) -->
+          <div class="ba__pane ba__pane--before">
+            <div class="ba__ph ba__ph--before"><span class="ba__label">BEFORE</span></div>
+            <img class="ba__img" src="assets/before-1.jpg" alt="Flat log footage straight out of camera." loading="eager" decoding="async" onerror="this.remove()" />
+          </div>
+          <!-- Handle -->
+          <button class="ba__handle" type="button" role="slider" aria-label="Reveal amount" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+            <span class="ba__handle-line" aria-hidden="true"></span>
+            <span class="ba__handle-grip" aria-hidden="true"></span>
+          </button>
+        </div>
+        <figcaption class="ba__hint">Drag to grade</figcaption>
+      </figure>
+
+      <div class="hero__copy">
+        <p class="eyebrow">Powergrade for DaVinci Resolve</p>
+        <h1 class="display h-hero">Your footage isn't the problem. Your grade is.</h1>
+        <p class="lede">One PowerGrade. Drop it on your timeline and get the cinematic look you've been chasing — in seconds, not years.</p>
+
+        <div class="cta">
+          <a class="btn lemonsqueezy-button" href="__CHECKOUT_URL__" data-buy>Get HolyGrade — $120</a>
+          <p class="fine">Instant download · Works with DaVinci Resolve 18+ · Free &amp; Studio</p>
+          <p class="trust"><span class="trust__dot" aria-hidden="true"></span> 14-day money-back guarantee — no questions asked.</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============================ PROOF IN MOTION ============================ -->
+    <section class="section section--flush reveal" aria-label="Graded reel">
+      <div class="reel">
+        <div class="reel__ph"><span class="ba__label">REEL · 16:9</span></div>
+        <video class="reel__video" autoplay muted loop playsinline preload="none" poster="assets/reel-poster.jpg" onerror="this.remove()">
+          <source src="assets/reel.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <p class="section__caption wrap">Every shot above: same footage, one PowerGrade, zero manual grading.</p>
+    </section>
+
+    <!-- ========================= MORE BEFORE / AFTERS ========================= -->
+    <section class="section wrap reveal" aria-labelledby="examples-h">
+      <div class="section__head">
+        <h2 class="display h-sec" id="examples-h">It works on your footage. Not just mine.</h2>
+        <p class="section__sub">Tested across log profiles from Sony, Canon, Blackmagic and iPhone.</p>
+      </div>
+
+      <div class="grid grid--examples">
+        <figure class="ba" data-ba aria-label="Daylight exterior before and after. Drag to reveal.">
+          <div class="ba__media" style="--pos:50%">
+            <div class="ba__pane ba__pane--after"><div class="ba__ph ba__ph--after"><span class="ba__label">AFTER</span></div><img class="ba__img" src="assets/after-2.jpg" alt="Graded daylight exterior." loading="lazy" decoding="async" onerror="this.remove()" /></div>
+            <div class="ba__pane ba__pane--before"><div class="ba__ph ba__ph--before"><span class="ba__label">BEFORE</span></div><img class="ba__img" src="assets/before-2.jpg" alt="Flat daylight exterior log footage." loading="lazy" decoding="async" onerror="this.remove()" /></div>
+            <button class="ba__handle" type="button" role="slider" aria-label="Reveal amount" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"><span class="ba__handle-line" aria-hidden="true"></span><span class="ba__handle-grip" aria-hidden="true"></span></button>
+          </div>
+          <figcaption class="ba__tag">Daylight exterior</figcaption>
+        </figure>
+
+        <figure class="ba" data-ba aria-label="Indoor tungsten before and after. Drag to reveal.">
+          <div class="ba__media" style="--pos:50%">
+            <div class="ba__pane ba__pane--after"><div class="ba__ph ba__ph--after"><span class="ba__label">AFTER</span></div><img class="ba__img" src="assets/after-3.jpg" alt="Graded indoor tungsten scene." loading="lazy" decoding="async" onerror="this.remove()" /></div>
+            <div class="ba__pane ba__pane--before"><div class="ba__ph ba__ph--before"><span class="ba__label">BEFORE</span></div><img class="ba__img" src="assets/before-3.jpg" alt="Flat indoor tungsten log footage." loading="lazy" decoding="async" onerror="this.remove()" /></div>
+            <button class="ba__handle" type="button" role="slider" aria-label="Reveal amount" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"><span class="ba__handle-line" aria-hidden="true"></span><span class="ba__handle-grip" aria-hidden="true"></span></button>
+          </div>
+          <figcaption class="ba__tag">Indoor tungsten</figcaption>
+        </figure>
+
+        <figure class="ba" data-ba aria-label="Low light before and after. Drag to reveal.">
+          <div class="ba__media" style="--pos:50%">
+            <div class="ba__pane ba__pane--after"><div class="ba__ph ba__ph--after"><span class="ba__label">AFTER</span></div><img class="ba__img" src="assets/after-4.jpg" alt="Graded low-light scene." loading="lazy" decoding="async" onerror="this.remove()" /></div>
+            <div class="ba__pane ba__pane--before"><div class="ba__ph ba__ph--before"><span class="ba__label">BEFORE</span></div><img class="ba__img" src="assets/before-4.jpg" alt="Flat low-light log footage." loading="lazy" decoding="async" onerror="this.remove()" /></div>
+            <button class="ba__handle" type="button" role="slider" aria-label="Reveal amount" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"><span class="ba__handle-line" aria-hidden="true"></span><span class="ba__handle-grip" aria-hidden="true"></span></button>
+          </div>
+          <figcaption class="ba__tag">Low light</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================ WHAT YOU GET ============================ -->
+    <section class="section wrap reveal" aria-labelledby="pack-h">
+      <div class="section__head">
+        <h2 class="display h-sec" id="pack-h">What's in the pack</h2>
+      </div>
+      <ul class="pack">
+        <li>8 PowerGrade files, ready to drag into Resolve</li>
+        <li>Install guide — you'll be grading within 5 minutes</li>
+        <li>Works with Resolve Free and Studio, version 18+</li>
+        <li>Bonus <code>.cube</code> LUT exports for use in any editor</li>
+        <li>Free updates for life</li>
+      </ul>
+    </section>
+
+    <!-- ============================ HOW IT WORKS ============================ -->
+    <section class="section wrap reveal" aria-labelledby="how-h">
+      <div class="section__head">
+        <h2 class="display h-sec" id="how-h">How it works</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__n">1</span>
+          <h3 class="step__t">Download the pack</h3>
+          <p class="step__d">One click after checkout. Yours forever.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">2</span>
+          <h3 class="step__t">Drag it into Resolve</h3>
+          <p class="step__d">PowerGrades live in your gallery. Drop one onto any clip.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">3</span>
+          <h3 class="step__t">Ship the cinematic version</h3>
+          <p class="step__d">Fine-tune exposure if you want. Or don't. It already looks right.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============================ SOCIAL PROOF ============================ -->
+    <section class="section wrap reveal" aria-labelledby="proof-h">
+      <div class="section__head">
+        <h2 class="display h-sec" id="proof-h">Who made this</h2>
+      </div>
+      <figure class="creds">
+        <div class="creds__photo">
+          <div class="ba__ph ba__ph--after"><span class="ba__label">PHOTO / LOGO</span></div>
+          <img class="ba__img" src="assets/creator.jpg" alt="Portrait of the colorist behind HolyGrade." loading="lazy" decoding="async" onerror="this.remove()" />
+        </div>
+        <blockquote class="creds__quote">
+          <p class="display">"This grade is the one I use on my own client work."</p>
+          <figcaption class="creds__by">
+            <strong>[YOUR NAME]</strong><br />
+            Colorist &amp; editor — [X] years, work seen by [audience/brands].
+          </figcaption>
+        </blockquote>
+      </figure>
+    </section>
+
+    <!-- ================================ FAQ ================================ -->
+    <section class="section wrap reveal" aria-labelledby="faq-h">
+      <div class="section__head">
+        <h2 class="display h-sec" id="faq-h">Questions</h2>
+      </div>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>Will this work with my version of Resolve?</summary>
+          <div class="faq__body"><p>Yes — HolyGrade is built for DaVinci Resolve 18 and later. Older projects can upgrade for free; PowerGrades carry across versions.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Do I need Resolve Studio?</summary>
+          <div class="faq__body"><p>No. Everything works in the free version of DaVinci Resolve. Studio is not required.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>What footage does it work best on?</summary>
+          <div class="faq__body"><p>It's tuned for log/flat profiles — Sony S-Log3, Canon C-Log, Blackmagic Film and iPhone Log — but there's a node in each grade to match standard Rec.709 footage too.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Is this a LUT?</summary>
+          <div class="faq__body"><p>No — a PowerGrade is a full node tree, far more flexible than a LUT. You can open it up and see exactly how the look is built.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Refunds?</summary>
+          <div class="faq__body"><p>14-day money-back guarantee, no questions asked. If it's not for you, email us and we'll refund it.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============================ FINAL CTA ============================ -->
+    <section class="finale reveal" aria-labelledby="finale-h">
+      <div class="finale__bg" aria-hidden="true">
+        <div class="ba__ph ba__ph--after"><span class="ba__label">AFTER</span></div>
+        <img class="ba__img" src="assets/after-1.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" />
+      </div>
+      <div class="finale__inner wrap">
+        <h2 class="display h-hero" id="finale-h">Stop settling for the flat version.</h2>
+        <a class="btn lemonsqueezy-button" href="__CHECKOUT_URL__" data-buy>Get HolyGrade — $120</a>
+        <p class="fine">Instant download · 14-day money-back guarantee</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================ FOOTER ================================ -->
+  <footer class="footer wrap">
+    <p class="footer__brand display">HolyGrade</p>
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="mailto:cody@paraflix.com.au">cody@paraflix.com.au</a>
+      <a href="#" data-doc="terms">Terms</a>
+      <a href="#" data-doc="privacy">Privacy</a>
+    </nav>
+    <p class="footer__copy">© 2026 Paraflix. All rights reserved.</p>
+  </footer>
+
+  <!-- Lemon Squeezy overlay checkout. Buttons work as plain links if this fails. -->
+  <script src="https://assets.lemonsqueezy.com/lemon.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
